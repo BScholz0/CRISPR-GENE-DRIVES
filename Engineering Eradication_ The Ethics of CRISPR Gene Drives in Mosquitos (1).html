@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Engineering Eradication: The Ethics of CRISPR Gene Drives in Mosquitos</title>
+<meta name="claude:search" content="An interactive ethics essay on whether countries should release CRISPR gene drive mosquitos to fight malaria. It walks through five ethical-framework steps with a gene drive inheritance visual, a comparison of three policy options, and a poll that reveals results. Styled with frosted translucent glass panels, like Apple's Liquid Glass.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--ink:#122238;--mut:#46566f;--glass:rgba(255,255,255,.36);--glass2:rgba(255,255,255,.55);--edge:rgba(255,255,255,.7);--sh:rgba(40,70,140,.2);--bg:#eaf1ff;--o1:#7cc4ff;--o2:#ffb3d9;--o3:#9ff0d0;--o4:#ffd9a0;--acc:#0a7cff;--acc2:#00b8a9;--warn:#e0467c;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#eef3ff;--mut:#a9b8d4;--glass:rgba(255,255,255,.08);--glass2:rgba(255,255,255,.16);--edge:rgba(255,255,255,.24);--sh:rgba(0,0,0,.55);--bg:#060b1a;--o1:#1b4fd8;--o2:#a21caf;--o3:#0e8f7e;--o4:#b45309;--acc:#5db0ff;--acc2:#45e0cf;--warn:#ff7aa8;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#eef3ff;--mut:#a9b8d4;--glass:rgba(255,255,255,.08);--glass2:rgba(255,255,255,.16);--edge:rgba(255,255,255,.24);--sh:rgba(0,0,0,.55);--bg:#060b1a;--o1:#1b4fd8;--o2:#a21caf;--o3:#0e8f7e;--o4:#b45309;--acc:#5db0ff;--acc2:#45e0cf;--warn:#ff7aa8;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
+*{box-sizing:border-box}
+body{margin:0;font:400 17px/1.6 Inter,-apple-system,"SF Pro Text","Helvetica Neue",Arial,sans-serif;color:var(--ink);background:radial-gradient(60% 50% at 12% 8%,var(--o1),transparent 62%),radial-gradient(50% 45% at 88% 18%,var(--o2),transparent 62%),radial-gradient(55% 50% at 72% 88%,var(--o3),transparent 62%),radial-gradient(50% 40% at 8% 92%,var(--o4),transparent 62%),var(--bg);background-attachment:fixed;-webkit-font-smoothing:antialiased}
+.g{background:linear-gradient(135deg,var(--glass2),var(--glass) 40%,var(--glass));backdrop-filter:blur(28px) saturate(190%);-webkit-backdrop-filter:blur(28px) saturate(190%);border:1px solid var(--edge);border-radius:28px;box-shadow:inset 0 1.5px 0 var(--edge),inset 0 -1px 0 rgba(255,255,255,.08),inset 1px 0 0 rgba(255,255,255,.18),0 24px 60px -18px var(--sh);padding:26px 28px}
+nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:9;margin:10px auto 0;width:max-content;max-width:calc(100% - 24px);display:flex;gap:2px;padding:6px;border-radius:999px;overflow-x:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:14px;padding:8px 14px;border-radius:999px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:var(--glass2);outline:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{max-width:1060px;margin:0 auto;padding:0 20px 80px}
+.hero{text-align:center;padding:96px 0 56px}
+h1{font-size:clamp(44px,9vw,104px);line-height:.98;letter-spacing:-.045em;font-weight:800;margin:0 0 20px;background:linear-gradient(120deg,var(--ink) 10%,var(--acc) 55%,var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:clamp(19px,2.6vw,26px);color:var(--mut);max-width:680px;margin:0 auto 32px;line-height:1.35}
+.q{max-width:720px;margin:0 auto 28px;font-size:clamp(18px,2.4vw,23px);font-weight:600;letter-spacing:-.015em;line-height:1.35}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{font:600 16px Inter,sans-serif;color:var(--ink);text-decoration:none;padding:14px 26px;border-radius:999px;border:1px solid var(--edge);background:var(--glass2);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);box-shadow:inset 0 1.5px 0 var(--edge),0 10px 30px -10px var(--sh);cursor:pointer}
+.btn.p{background:linear-gradient(180deg,#4aa3ff,#0a7cff);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:56px}
+.stat b{display:block;font-size:44px;letter-spacing:-.04em;line-height:1.05}
+.stat span{color:var(--mut);font-size:15px}
+section{padding:72px 0 0}
+.hd{display:flex;align-items:center;gap:16px;margin-bottom:10px}
+.num{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:20px;border:1px solid var(--edge);background:radial-gradient(circle at 30% 25%,var(--glass2),var(--glass));box-shadow:inset 0 2px 0 var(--edge),0 10px 24px -8px var(--sh)}
+h2{font-size:clamp(30px,5vw,52px);letter-spacing:-.035em;line-height:1.05;margin:0;font-weight:700}
+h3{font-size:21px;letter-spacing:-.02em;margin:0 0 8px;line-height:1.25}
+.lead{color:var(--mut);font-size:19px;max-width:700px;margin:0 0 28px}
+p{margin:0 0 14px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.grid+.grid,.g+.grid,.grid+.g,.g+.g{margin-top:16px}
+.m{color:var(--mut)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--glass2);border:1px solid var(--edge);margin-bottom:10px}
+.tag.w{color:var(--warn)}
+.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;max-width:260px;margin:12px 0}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--glass);border:1px solid var(--edge)}
+.dots i.on{background:radial-gradient(circle at 30% 25%,#fff,var(--acc) 60%,var(--acc2));border-color:transparent;box-shadow:0 2px 8px -2px var(--acc)}
+.big{font-size:56px;font-weight:800;letter-spacing:-.045em;line-height:1}
+svg text{fill:var(--mut);font:500 12px Inter,sans-serif}
+input[type=range]{width:100%;accent-color:var(--acc)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:480px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--edge);font-size:15px;vertical-align:top}
+th{font-weight:600}
+.r{font-weight:600;white-space:nowrap}
+.cond{list-style:none;padding:0;margin:0}
+.cond li{padding:10px 0 10px 34px;position:relative}
+.cond li::before{content:"✓";position:absolute;left:0;top:10px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;color:#fff;background:linear-gradient(180deg,#4aa3ff,#0a7cff)}
+.opt{display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;margin-top:12px;padding:18px 20px;border-radius:22px;border:1.5px solid var(--edge);background:var(--glass)}
+.opt[aria-pressed=true]{border-color:var(--acc);background:var(--glass2);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 30%,transparent)}
+.opt b{display:block;font-size:18px}
+.bar{height:16px;border-radius:999px;background:var(--glass);border:1px solid var(--edge);overflow:hidden;margin:6px 0 14px}
+.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .6s}
+.bar.mine i{background:linear-gradient(90deg,#ff9bc4,#ffb86b)}
+.src li{margin-bottom:12px;padding-left:4px}
+.src a{color:var(--acc);word-break:break-word}
+.hide{display:none}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:40px 0 0}
+@media (prefers-reduced-motion:no-preference){.hero .g{animation:fl 9s ease-in-out infinite alternate}@keyframes fl{to{transform:translateY(-8px)}}}
+@media (max-width:600px){.g{padding:22px 20px;border-radius:24px}.hero{padding-top:64px}}
+</style>
+</head>
+<body>
+<nav class="g" aria-label="Sections">
+<a href="#recognize">Issue</a><a href="#facts">Facts</a><a href="#evaluate">Options</a><a href="#decide">Decision</a><a href="#act">Vote</a><a href="#sources">Sources</a>
+</nav>
+<main>
+<header class="hero">
+<h1>Engineering Eradication</h1>
+<p class="sub">The ethics of CRISPR gene drives in mosquitos</p>
+<div class="g q">Should countries release CRISPR-based gene drive mosquitos into the wild to reduce or eradicate malaria?</div>
+<div class="btns"><a class="btn p" href="#recognize">Start reading</a><a class="btn" href="#act">Jump to the vote</a></div>
+<div class="stats">
+<div class="g stat"><b>~600,000</b><span>malaria deaths each year, mostly children under five in sub-Saharan Africa</span></div>
+<div class="g stat"><b>~200 million</b><span>malaria cases each year</span></div>
+<div class="g stat"><b>3 billion</b><span>people live where malaria is endemic</span></div>
+</div>
+</header>
+
+<section id="recognize">
+<div class="hd"><div class="num">1</div><h2>Recognize the issue</h2></div>
+<p class="lead">A tool that could end a deadly disease also rewrites a wild species for good, and mosquitos ignore borders.</p>
+<div class="g">
+<h3>Why it matters now</h3>
+<p>Gene drives force an edit to spread through every generation. Lab work, including suppression of <i>Anopheles gambiae</i> and parasite-blocking drives, and phased testing guidelines are moving faster than international norms for community consent.</p>
+<p class="m">The dilemma: our duty to save human lives collides with ecological risk and with the autonomy of people who live next door to a release but never agreed to it.</p>
+</div>
+<div class="grid">
+<div class="g"><span class="tag">Malaria-affected communities</span><h3>Life, health and equity</h3><p class="m">They want relief from preventable disease and its economic burden.</p></div>
+<div class="g"><span class="tag">Ecological scientists</span><h3>Precaution and biodiversity</h3><p class="m">They warn about irreversible food-web changes and spread to non-target species.</p></div>
+<div class="g"><span class="tag">Neighboring communities</span><h3>Autonomy and consent</h3><p class="m">They want a real say before a self-spreading organism crosses into their land.</p></div>
+<div class="g"><span class="tag">Biotech and global health groups</span><h3>Innovation and safety</h3><p class="m">They value public health impact, scientific progress and containment.</p></div>
+</div>
+</section>
+
+<section id="facts">
+<div class="hd"><div class="num">2</div><h2>Get the facts</h2></div>
+<p class="lead">How a gene drive breaks the normal rules of inheritance, and what could go wrong.</p>
+<div class="grid">
+<div class="g"><h3>Normal inheritance</h3><div class="big">50%</div><p class="m">Each offspring has a coin-flip chance of getting a given gene.</p><div class="dots" id="d1" role="img" aria-label="50 of 100 dots lit"></div></div>
+<div class="g"><h3>CRISPR gene drive</h3><div class="big">~99%</div><p class="m">Cas9 cuts the partner chromosome and the cell copies the drive into the gap, so nearly all offspring inherit it.</p><div class="dots" id="d2" role="img" aria-label="99 of 100 dots lit"></div></div>
+</div>
+<div class="g">
+<h3>How fast does it spread?</h3>
+<p class="m">Illustrative model: a drive released into 1% of a population with 99% copying efficiency, versus a normal gene at the same start. It ignores fitness costs and resistance, so real spread would be slower and messier.</p>
+<svg id="ch" viewBox="0 0 640 260" width="100%" role="img" aria-label="Line chart of gene frequency over 12 generations: the drive rises toward 100 percent while a normal gene stays near 1 percent"></svg>
+<label for="gen" class="m">Generation: <b id="gv">6</b></label>
+<input id="gen" type="range" min="0" max="12" value="6">
+<p id="ro" style="margin:8px 0 0;font-weight:600"></p>
+</div>
+<div class="grid">
+<div class="g"><span class="tag">Suppression</span><h3>Crash the population</h3><p class="m">Targets the <i>doublesex</i> gene. Females with one copy stay fertile and pass the drive on; females with two develop intersex traits and cannot bite or lay eggs. Models suggest releasing just 10 mosquitos at separate sites in Burkina Faso could cut the population by 95% within four years.</p></div>
+<div class="g"><span class="tag">Replacement</span><h3>Block the parasite</h3><p class="m">Inserts genes that stop <i>Plasmodium falciparum</i> from developing in the mosquito’s gut and salivary glands. The mosquitos live on, but stop spreading malaria.</p></div>
+<div class="g"><span class="tag">Daisy-chain</span><h3>Built to fade out</h3><p class="m">Splits drive components across chromosomes so the edit dies out after several generations. Researchers such as Kevin Esvelt also propose reversal drives that overwrite an earlier edit.</p></div>
+</div>
+<div class="grid">
+<div class="g"><span class="tag w">Risk</span><h3>Resistance and surprises</h3><p class="m">If a cell repairs the cut by stitching the ends back together (non-homologous end joining) instead of copying the drive, the target no longer matches the guide RNA. Drive-resistant mosquitos can then outcompete the engineered ones. Field results may also differ from lab results.</p></div>
+<div class="g"><span class="tag w">Policy gap</span><h3>Borders and consent</h3><p class="m">The WHO’s 2021 guidance sets a phased testing pathway with safety review and community engagement. The Cartagena Protocol requires notifying neighbors, but no global mechanism settles a dispute when one country approves a release and a neighbor objects. Individual informed consent is practically impossible once mosquitos are free.</p></div>
+</div>
+</section>
+
+<section id="evaluate">
+<div class="hd"><div class="num">3</div><h2>Evaluate the options</h2></div>
+<p class="lead">Three ways countries could respond, judged through three ethical approaches.</p>
+<div class="grid">
+<div class="g"><span class="tag">Option A</span><h3>Release now</h3><p class="m">Immediate release of self-sustaining suppression drives in the hardest-hit regions.</p></div>
+<div class="g"><span class="tag">Option B</span><h3>Phased and conditional</h3><p class="m">Start with self-limiting (daisy-chain) or replacement drives, and only after cross-border agreements and local community standards are met.</p></div>
+<div class="g"><span class="tag">Option C</span><h3>Global moratorium</h3><p class="m">Keep gene drive mosquitos in labs and put funding into bed nets and malaria vaccines.</p></div>
+</div>
+<div class="grid">
+<div class="g"><span class="tag">Utilitarian · supports B</span><h3>Count the lives</h3><p class="m">Judge actions by consequences. Preventing about 600,000 deaths and 200 million infections a year is an overwhelming benefit, while phased, self-limiting designs cut the risk of irreversible ecological harm.</p></div>
+<div class="g"><span class="tag w">Rights · the case against B</span><h3>Consent can’t be skipped</h3><p class="m">People have a right to consent to interventions in their shared environment. A drive that crosses borders erodes that autonomy, and even a phased release can’t obtain individual consent. This pulls toward C and challenges a purely utilitarian answer.</p></div>
+<div class="g"><span class="tag">Justice · supports B</span><h3>Who bears the risk?</h3><p class="m">Sub-Saharan Africa carries most malaria deaths and would also carry the ecological risk if a drive misfires. Justice calls for leadership by affected regions, not delays imposed by countries that already eliminated malaria.</p></div>
+</div>
+</section>
+
+<section id="decide">
+<div class="hd"><div class="num">4</div><h2>Make a decision and test it</h2></div>
+<p class="lead">Countries should adopt Option B, rejecting both an indefinite moratorium and an unrestricted release.</p>
+<div class="g tw">
+<table>
+<tr><th></th><th>Utilitarian</th><th>Rights</th><th>Justice</th></tr>
+<tr><th>A. Release now</th><td class="r">Mixed</td><td class="r">Weak</td><td class="r">Weak</td></tr>
+<tr><th>B. Phased and conditional</th><td class="r">Strong</td><td class="r">Mixed</td><td class="r">Strong</td></tr>
+<tr><th>C. Moratorium</th><td class="r">Weak</td><td class="r">Strong</td><td class="r">Mixed</td></tr>
+</table>
+<p class="m" style="margin:14px 0 0">B is the only option with no “Weak” rating. It is the least bad on rights, not a perfect fit, and I take the Rights objection seriously.</p>
+</div>
+<div class="g">
+<h3>Releases should proceed only when</h3>
+<ul class="cond"><li>Self-limiting daisy-chain or parasite-blocking drives have been validated in trials first.</li><li>Binding agreements exist across the communities and nations within the mosquito’s dispersal range.</li></ul>
+<p class="m" style="margin-top:14px">B honors the duty to deploy life-saving technology, respects consent and reversibility, and centers local governance in the affected regions.</p>
+</div>
+</section>
+
+<section id="act">
+<div class="hd"><div class="num">5</div><h2>Act and reflect</h2></div>
+<div class="grid">
+<div class="g"><h3>Action plan</h3><p class="m">Regional bodies such as the WHO should finalize government protocols and fund local ecological monitoring teams in and near release areas. Everything should be tested in labs and caged trials before any open field release.</p></div>
+<div class="g"><h3>Reflection</h3><p class="m">Traditional individual informed consent breaks down when biotechnology alters a shared ecosystem. That precedent will shape debates over using CRISPR against invasive species and for conservation.</p></div>
+</div>
+<div class="g">
+<h3>Would you approve a release?</h3>
+<p class="m">Choose the option you support, then see how everyone voted and which ethical approach your choice matches.</p>
+<div id="opts">
+<button class="opt" data-v="A" aria-pressed="false"><b>A. Release now</b><span class="m">Self-sustaining suppression drives, right away, where malaria is worst.</span></button>
+<button class="opt" data-v="B" aria-pressed="false"><b>B. Phased and conditional release</b><span class="m">Self-limiting or replacement drives first, with cross-border and community agreement.</span></button>
+<button class="opt" data-v="C" aria-pressed="false"><b>C. Global moratorium</b><span class="m">Labs only, with funding for bed nets and vaccines.</span></button>
+</div>
+<p style="margin-top:18px"><button class="btn p" id="go" disabled>Submit my vote</button></p>
+<p class="m" id="note" role="status"></p>
+<div id="res" class="hide" aria-live="polite">
+<h3 style="margin-top:20px">Results</h3>
+<div id="bars"></div>
+<div class="tw"><table><thead><tr><th>Option</th><th>Votes</th><th>Share</th></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="g" style="margin-top:18px;border-radius:22px"><h3 id="mt"></h3><p class="m" id="mp" style="margin:0"></p></div>
+</div>
+</div>
+</section>
+
+<section id="sources">
+<div class="hd"><h2>Bibliography</h2></div>
+<p class="lead">Four feature-length articles (marked) anchor the research, supported by a short explainer and scholarly and WHO sources.</p>
+<div class="g"><ol class="src">
+<li>Kirk Bonde, Mathias. 2024. “The Ultra-Selfish Gene.” Works in Progress. <a href="https://worksinprogress.co/issue/the-ultra-selfish-gene/">worksinprogress.co</a> <span class="tag">feature-length</span></li>
+<li>Shaw, Jonathan. 2016. “Gene Drives Promise Unprecedented Human Control of the Environment.” Harvard Magazine, April 15. <a href="https://www.harvardmagazine.com/2016/04/editing-an-end-to-malaria">harvardmagazine.com</a> <span class="tag">feature-length</span></li>
+<li>Bajak, Aleszu. 2016. “For the Mosquito Problem, a Bumper Crop of Ideas.” Undark Magazine, June 23. <a href="https://undark.org/2016/06/23/multiplying-paths-genetically-modified-mosquitoes/">undark.org</a> <span class="tag">feature-length</span></li>
+<li>2017. “Should Genetic Engineering Be Used as a Tool for Conservation?” Yale E360. <a href="https://e360.yale.edu/features/should-new-genetic-engineering-be-used-as-a-conservation-tool">e360.yale.edu</a> <span class="tag">feature-length</span></li>
+<li>Henderson, Hope, and Jodi Halpern. 2024. “CRISPR &amp; Ethics.” Innovative Genomics Institute, November 21. <a href="https://innovativegenomics.org/crisprpedia/crispr-ethics/">innovativegenomics.org</a></li>
+<li>Resnik, David B. 2017. “Ethics of Community Engagement in Field Trials of Genetically Modified Mosquitoes.” Developing World Bioethics 18 (2): 135–43. <a href="https://doi.org/10.1111/dewb.12147">doi.org/10.1111/dewb.12147</a></li>
+<li>Kolopack, Pamela A., and James V. Lavery. 2017. “Informed Consent in Field Trials of Gene-Drive Mosquitoes.” Gates Open Research 1: 14. <a href="https://doi.org/10.12688/gatesopenres.12771.1">doi.org/10.12688/gatesopenres.12771.1</a></li>
+<li>World Health Organization. 2021. “WHO Issues New Guidance for Research on Genetically Modified Mosquitoes to Fight Malaria and Other Vector-Borne Diseases.” May 19. <a href="https://www.who.int/news/item/19-05-2021-who-issues-new-guidance-for-research-on-genetically-modified-mosquitoes-to-fight-malaria-and-other-vector-borne-diseases">who.int</a></li>
+</ol></div>
+</section>
+<footer>Final project for Ethical Issues in Science, ECFS.</footer>
+</main>
+<script>
+(function(){
+function dots(id,n){var el=document.getElementById(id);for(var i=0;i<100;i++){var d=document.createElement('i');if(i<n)d.className='on';el.appendChild(d)}}
+dots('d1',50);dots('d2',99);
+
+var P=[0.01],N=[0.01];
+for(var g=1;g<=12;g++){var p=P[g-1];P.push(Math.min(1,p+0.99*p*(1-p)));N.push(0.01)}
+var X=function(g){return 40+g*(580/12)},Y=function(p){return 220-p*200};
+var ns='http://www.w3.org/2000/svg',ch=document.getElementById('ch');
+function el(t,a,txt){var e=document.createElementNS(ns,t);for(var k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;ch.appendChild(e);return e}
+[0,.5,1].forEach(function(v){el('line',{x1:40,x2:620,y1:Y(v),y2:Y(v),stroke:'currentColor','stroke-opacity':.15});el('text',{x:4,y:Y(v)+4},Math.round(v*100)+'%')});
+el('text',{x:40,y:248},'Generation 0');el('text',{x:620,y:248,'text-anchor':'end'},'12');
+function path(a,c){return el('path',{d:a.map(function(v,i){return(i?'L':'M')+X(i)+' '+Y(v)}).join(' '),fill:'none',stroke:c,'stroke-width':4,'stroke-linecap':'round','stroke-linejoin':'round'})}
+path(N,'#ff7aa8');path(P,'#0a7cff');
+el('text',{x:44,y:Y(.01)-10},'Normal gene');el('text',{x:X(7)-20,y:Y(.2)},'Gene drive');
+var m1=el('circle',{r:7,fill:'#0a7cff',stroke:'#fff','stroke-width':2}),m2=el('circle',{r:7,fill:'#ff7aa8',stroke:'#fff','stroke-width':2});
+var sl=document.getElementById('gen');
+function upd(){var g=+sl.value;document.getElementById('gv').textContent=g;m1.setAttribute('cx',X(g));m1.setAttribute('cy',Y(P[g]));m2.setAttribute('cx',X(g));m2.setAttribute('cy',Y(N[g]));
+document.getElementById('ro').textContent='Gene drive: '+(P[g]*100).toFixed(1)+'% of the population. Normal gene: '+(N[g]*100).toFixed(1)+'%.'}
+sl.addEventListener('input',upd);upd();
+
+var LAB={A:'A. Release now',B:'B. Phased and conditional',C:'C. Moratorium'};
+var MATCH={A:['Closest to the utilitarian approach, pushed to its limit','You put speed and lives saved first. This gives the least weight to consent, reversibility and cross-border risk, which is where the Rights and Justice approaches push back.'],
+B:['Balances all three approaches','You save lives (utilitarian), require consent and reversibility (rights) and put affected regions in charge (justice). The Rights objection still applies: consent is hard to obtain for a mosquito that crosses borders.'],
+C:['Closest to the rights approach','You hold that a release without meaningful consent is not justified. The cost is that malaria deaths continue while the governance gap is closed.']};
+var sel=null,voted=null,counts={A:0,B:0,C:0},shared=false,uid=null,dbr=null;
+var go=document.getElementById('go'),note=document.getElementById('note');
+document.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){if(voted)return;sel=b.dataset.v;document.querySelectorAll('.opt').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});go.disabled=false})});
+function show(){
+var tot=counts.A+counts.B+counts.C,bars=document.getElementById('bars'),tb=document.getElementById('tb');bars.textContent='';tb.textContent='';
+['A','B','C'].forEach(function(k){var pc=tot?Math.round(counts[k]/tot*100):0;
+var l=document.createElement('div');l.textContent=LAB[k]+(voted===k?' (your vote)':'')+' · '+pc+'%';
+var b=document.createElement('div');b.className='bar'+(voted===k?' mine':'');var i=document.createElement('i');i.style.width=pc+'%';b.appendChild(i);bars.appendChild(l);bars.appendChild(b);
+var tr=document.createElement('tr');[LAB[k],counts[k],pc+'%'].forEach(function(v){var td=document.createElement('td');td.textContent=v;tr.appendChild(td)});tb.appendChild(tr)});
+document.getElementById('mt').textContent=MATCH[voted][0];document.getElementById('mp').textContent=MATCH[voted][1];
+document.getElementById('res').classList.remove('hide');
+note.textContent=shared?'Thanks for voting. '+tot+' '+(tot===1?'vote':'votes')+' so far.':'Votes on this copy of the page are not shared, so these results show only your own vote.'}
+go.addEventListener('click',function(){if(!sel||voted)return;voted=sel;counts[sel]++;
+document.querySelectorAll('.opt').forEach(function(x){x.disabled=true});go.disabled=true;go.textContent='Vote submitted';
+if(dbr&&uid){dbr.doc('votes/'+uid).set({choice:sel,at:Date.now()}).catch(function(){shared=false;show()})}
+show()});
+Promise.all([claude.use('db'),claude.use('user')]).then(function(r){
+if(!r[0]||!r[1])return;dbr=r[0];return r[1].id().then(function(id){if(!id)return;uid=id;shared=true;
+dbr.collection('votes').onSnapshot(function(s){var c={A:0,B:0,C:0},mine=null;
+s.docs.forEach(function(d){var v=d.data()&&d.data().choice;if(c[v]!=null){c[v]++;if(d.id===uid)mine=v}});
+counts=c;if(mine&&!voted){voted=mine;sel=mine;document.querySelectorAll('.opt').forEach(function(x){x.disabled=true;x.setAttribute('aria-pressed',x.dataset.v===mine?'true':'false')});go.disabled=true;go.textContent='Vote submitted'}
+if(voted)show()},function(){shared=false})})}).catch(function(){});
+})();
+</script>
+</body>
+</html>
